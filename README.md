@@ -6,19 +6,19 @@ from the [Remotive](https://remotive.com) and [Jobicy](https://jobicy.com) publi
 
 **Live site:** https://mwangimark.github.io/frontend-job-tracker/ (Angular app in `site/`, redeployed after every update)
 
-**Last updated:** 2026-12-01 · **Jobs tracked:** 850 · **Open to Kenya:** 73 ·
-**New today:** 64 (6 open to Kenya)
+**Last updated:** 2026-12-03 · **Jobs tracked:** 875 · **Open to Kenya:** 74 ·
+**New today:** 25 (1 open to Kenya)
 
-**By role:** General Software: 267 · Data & AI: 111 · Engineering Leadership: 78 · Backend: 73 · Full-stack: 71 · Solutions & Integrations: 64 · QA & Testing: 60 · DevOps & Cloud: 39 · Mobile: 36 · Frontend: 28 · Embedded & Systems: 23
+**By role:** General Software: 275 · Data & AI: 113 · Engineering Leadership: 80 · Backend: 77 · Full-stack: 71 · Solutions & Integrations: 65 · QA & Testing: 61 · DevOps & Cloud: 44 · Mobile: 37 · Frontend: 29 · Embedded & Systems: 23
 
 ## New jobs per day (last 30 days)
 
 ```mermaid
 xychart-beta
-    x-axis ["11-12", "11-13", "11-14", "11-15", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01"]
+    x-axis ["11-12", "11-13", "11-14", "11-15", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-03"]
     y-axis "New jobs" 0 --> 106
-    bar [106, 56, 47, 10, 32, 24, 35, 62, 46, 26, 47, 47, 33, 83, 27, 30, 50, 25, 64]
-    line [7, 7, 1, 1, 0, 0, 2, 2, 0, 4, 2, 10, 0, 27, 2, 1, 0, 1, 6]
+    bar [106, 56, 47, 10, 32, 24, 35, 62, 46, 26, 47, 47, 33, 83, 27, 30, 50, 25, 64, 25]
+    line [7, 7, 1, 1, 0, 0, 2, 2, 0, 4, 2, 10, 0, 27, 2, 1, 0, 1, 6, 1]
 ```
 Bars: all new jobs. Line: new jobs open to Kenya.
 
@@ -26,26 +26,26 @@ Bars: all new jobs. Line: new jobs open to Kenya.
 
 | Published | Job | Role | Company | Location | Open to Kenya |
 |---|---|---|---|---|---|
-| 2026-12-01 | [Staff Product Engineer, Client Marketing - US](https://jobicy.com/jobs/165325-staff-product-engineer-client-marketing-us) | General Software | Luxury Presence | USA |  |
-| 2026-12-01 | [Staff Product Engineer, Client Marketing - CANADA](https://jobicy.com/jobs/165317-staff-product-engineer-client-marketing-canada) | General Software | Luxury Presence | Canada |  |
-| 2026-12-01 | [Backend Engineer (Go), Primitives: Workflow Engine](https://jobicy.com/jobs/165300-backend-engineer-go-primitives-workflow-engine) | Backend | GitLab | UK |  |
-| 2026-12-01 | [Lead Engineer (South Korea)](https://jobicy.com/jobs/165291-lead-engineer-south-korea) | General Software | BJAK | South Korea |  |
-| 2026-12-01 | [Lead Engineer (Vietnam)](https://jobicy.com/jobs/165290-lead-engineer-vietnam) | General Software | BJAK | Vietnam |  |
-| 2026-12-01 | [Lead Engineer (Thailand)](https://jobicy.com/jobs/165289-lead-engineer-thailand) | General Software | BJAK | Thailand |  |
-| 2026-12-01 | [Lead Engineer (China)](https://jobicy.com/jobs/165288-lead-engineer-china) | General Software | BJAK | China |  |
-| 2026-12-01 | [Lead Engineer (Singapore)](https://jobicy.com/jobs/165287-lead-engineer-singapore) | General Software | BJAK | Singapore |  |
-| 2026-12-01 | [Lead Engineer (Hong Kong)](https://jobicy.com/jobs/165286-lead-engineer-hong-kong) | General Software | BJAK | Hong Kong |  |
-| 2026-12-01 | [Lead Engineer - AI Payments App](https://jobicy.com/jobs/165285-lead-engineer-ai-payments-app) | Data & AI | BJAK | Hong Kong |  |
-| 2026-12-01 | [Lead Engineer - Travel FX App](https://jobicy.com/jobs/165284-lead-engineer-travel-fx-app) | General Software | BJAK | Hong Kong |  |
-| 2026-12-01 | [Lead Engineer - Wealth Management App](https://jobicy.com/jobs/165283-lead-engineer-wealth-management-app) | General Software | BJAK | Hong Kong |  |
-| 2026-12-01 | [Lead Engineer - Stock Trading App](https://jobicy.com/jobs/165282-lead-engineer-stock-trading-app) | General Software | BJAK | Hong Kong |  |
-| 2026-12-01 | [Lead Engineer - Wealth Management Apps](https://jobicy.com/jobs/165281-lead-engineer-wealth-management-apps) | General Software | BJAK | China |  |
-| 2026-12-01 | [Engineering Manager](https://jobicy.com/jobs/165280-engineering-manager-18) | Engineering Leadership | BJAK | Hong Kong |  |
-| 2026-12-01 | [Engineering Manager - AI Payments App](https://jobicy.com/jobs/165279-engineering-manager-ai-payments-app) | Engineering Leadership | BJAK | Hong Kong |  |
-| 2026-12-01 | [Engineering Manager - Travel FX App](https://jobicy.com/jobs/165278-engineering-manager-travel-fx-app) | Engineering Leadership | BJAK | Hong Kong |  |
-| 2026-12-01 | [Lead Engineer - AI-Native Email App](https://jobicy.com/jobs/165277-lead-engineer-ai-native-email-app) | Data & AI | BJAK | Hong Kong |  |
-| 2026-12-01 | [Engineering Manager - Wealth Management App](https://jobicy.com/jobs/165276-engineering-manager-wealth-management-app) | Engineering Leadership | BJAK | Hong Kong |  |
-| 2026-12-01 | [Engineering Manager - Stock Trading App](https://jobicy.com/jobs/165275-engineering-manager-stock-trading-app) | Engineering Leadership | BJAK | Hong Kong |  |
+| 2026-12-02 | [Senior Engineering Manager, Platform](https://jobicy.com/jobs/165508-senior-engineering-manager-platform) | Engineering Leadership | Fieldguide | USA |  |
+| 2026-12-02 | [1208 - .Net Developer](https://jobicy.com/jobs/165500-1208-net-developer) | Backend | GoFasti | Mexico |  |
+| 2026-12-02 | [1207 - QA Automation](https://jobicy.com/jobs/165497-1207-qa-automation) | QA & Testing | GoFasti | LATAM |  |
+| 2026-12-02 | [Staff Software Engineer, Applied AI (Remote, US)](https://jobicy.com/jobs/165486-staff-software-engineer-applied-ai-remote-us) | Data & AI | Sayari | USA |  |
+| 2026-12-02 | [Commissioning Engineer, Renewables](https://jobicy.com/jobs/165480-commissioning-engineer-renewables) | General Software | Aypa Power | USA |  |
+| 2026-12-02 | [Senior Manager, Software Engineering](https://jobicy.com/jobs/165458-senior-manager-software-engineering) | General Software | Palmetto Clean Technology | USA |  |
+| 2026-12-02 | [Principal AI Software Engineer, Platform](https://jobicy.com/jobs/165454-principal-ai-software-engineer-platform) | DevOps & Cloud | brightwheel | USA |  |
+| 2026-12-02 | [Software Engineer - Mobile iOS (Remote Eligible in Bulgaria)](https://jobicy.com/jobs/165447-software-engineer-mobile-ios-remote-eligible-in-bulgaria) | Mobile | Smartsheet | Bulgaria |  |
+| 2026-12-02 | [Senior Software Engineer - Databases SRE / Sweden / Remote](https://jobicy.com/jobs/165438-senior-software-engineer-databases-sre-sweden-remote) | DevOps & Cloud | Grafana Labs | Germany,  Ireland,  Spain,  Sweden,  UK |  |
+| 2026-12-02 | [Technical Systems Developer](https://jobicy.com/jobs/165411-technical-systems-developer) | General Software | Clipboard | LATAM |  |
+| 2026-12-02 | [Electrical Design Engineer](https://jobicy.com/jobs/165396-electrical-design-engineer) | General Software | Armada | USA |  |
+| 2026-12-02 | [.NET Devs Services - Remote (Only Mexico)](https://jobicy.com/jobs/165373-net-devs-services-remote-only-mexico) | Backend | Orion Innovation | Mexico |  |
+| 2026-12-02 | [Software Engineer in Hardware Infrastructure](https://jobicy.com/jobs/165361-software-engineer-in-hardware-infrastructure-2) | DevOps & Cloud | Nebius | Europe |  |
+| 2026-12-02 | [Backend Engineer, Trusted Agentic Development](https://jobicy.com/jobs/165355-backend-engineer-trusted-agentic-development) | Backend | GitLab | Poland |  |
+| 2026-12-02 | [Senior Software Engineer](https://jobicy.com/jobs/158394-senior-software-engineer-19) | General Software | Spotify | Canada |  |
+| 2026-12-02 | [Senior Software Engineer - Enterprise AI](https://jobicy.com/jobs/158399-senior-software-engineer-enterprise-ai) | Data & AI | Spotify | USA |  |
+| 2026-12-02 | [Forward Deployed Engineer - Software Engineer - United Kingdom](https://jobicy.com/jobs/158357-forward-deployed-engineer-software-engineer-united-kingdom) | Solutions & Integrations | Elevenlabs | UK |  |
+| 2026-12-02 | [Senior AI Engineer, Agentic Platform](https://jobicy.com/jobs/158318-senior-ai-engineer-agentic-platform) | DevOps & Cloud | WorkWave | UK |  |
+| 2026-12-02 | [Golang System Software Engineer - Containers / Virtualisation](https://jobicy.com/jobs/158296-golang-system-software-engineer-containers-virtualisation) | Backend | Canonical | EMEA,  LATAM,  Canada,  USA | ✅ |
+| 2026-12-02 | [Product Engineer](https://jobicy.com/jobs/158270-product-engineer) | General Software | Roboflow | USA |  |
 
 ## How it works
 
