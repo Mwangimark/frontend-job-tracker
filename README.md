@@ -6,19 +6,19 @@ from the [Remotive](https://remotive.com) and [Jobicy](https://jobicy.com) publi
 
 **Live site:** https://mwangimark.github.io/frontend-job-tracker/ (Angular app in `site/`, redeployed after every update)
 
-**Last updated:** 2026-12-03 · **Jobs tracked:** 875 · **Open to Kenya:** 74 ·
-**New today:** 25 (1 open to Kenya)
+**Last updated:** 2026-12-04 · **Jobs tracked:** 925 · **Open to Kenya:** 78 ·
+**New today:** 50 (4 open to Kenya)
 
-**By role:** General Software: 275 · Data & AI: 113 · Engineering Leadership: 80 · Backend: 77 · Full-stack: 71 · Solutions & Integrations: 65 · QA & Testing: 61 · DevOps & Cloud: 44 · Mobile: 37 · Frontend: 29 · Embedded & Systems: 23
+**By role:** General Software: 284 · Data & AI: 125 · Engineering Leadership: 84 · Backend: 82 · Full-stack: 78 · QA & Testing: 67 · Solutions & Integrations: 66 · DevOps & Cloud: 47 · Mobile: 37 · Frontend: 31 · Embedded & Systems: 24
 
 ## New jobs per day (last 30 days)
 
 ```mermaid
 xychart-beta
-    x-axis ["11-12", "11-13", "11-14", "11-15", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-03"]
+    x-axis ["11-12", "11-13", "11-14", "11-15", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-03", "12-04"]
     y-axis "New jobs" 0 --> 106
-    bar [106, 56, 47, 10, 32, 24, 35, 62, 46, 26, 47, 47, 33, 83, 27, 30, 50, 25, 64, 25]
-    line [7, 7, 1, 1, 0, 0, 2, 2, 0, 4, 2, 10, 0, 27, 2, 1, 0, 1, 6, 1]
+    bar [106, 56, 47, 10, 32, 24, 35, 62, 46, 26, 47, 47, 33, 83, 27, 30, 50, 25, 64, 25, 50]
+    line [7, 7, 1, 1, 0, 0, 2, 2, 0, 4, 2, 10, 0, 27, 2, 1, 0, 1, 6, 1, 4]
 ```
 Bars: all new jobs. Line: new jobs open to Kenya.
 
@@ -26,26 +26,26 @@ Bars: all new jobs. Line: new jobs open to Kenya.
 
 | Published | Job | Role | Company | Location | Open to Kenya |
 |---|---|---|---|---|---|
-| 2026-12-02 | [Senior Engineering Manager, Platform](https://jobicy.com/jobs/165508-senior-engineering-manager-platform) | Engineering Leadership | Fieldguide | USA |  |
-| 2026-12-02 | [1208 - .Net Developer](https://jobicy.com/jobs/165500-1208-net-developer) | Backend | GoFasti | Mexico |  |
-| 2026-12-02 | [1207 - QA Automation](https://jobicy.com/jobs/165497-1207-qa-automation) | QA & Testing | GoFasti | LATAM |  |
-| 2026-12-02 | [Staff Software Engineer, Applied AI (Remote, US)](https://jobicy.com/jobs/165486-staff-software-engineer-applied-ai-remote-us) | Data & AI | Sayari | USA |  |
-| 2026-12-02 | [Commissioning Engineer, Renewables](https://jobicy.com/jobs/165480-commissioning-engineer-renewables) | General Software | Aypa Power | USA |  |
-| 2026-12-02 | [Senior Manager, Software Engineering](https://jobicy.com/jobs/165458-senior-manager-software-engineering) | General Software | Palmetto Clean Technology | USA |  |
-| 2026-12-02 | [Principal AI Software Engineer, Platform](https://jobicy.com/jobs/165454-principal-ai-software-engineer-platform) | DevOps & Cloud | brightwheel | USA |  |
-| 2026-12-02 | [Software Engineer - Mobile iOS (Remote Eligible in Bulgaria)](https://jobicy.com/jobs/165447-software-engineer-mobile-ios-remote-eligible-in-bulgaria) | Mobile | Smartsheet | Bulgaria |  |
-| 2026-12-02 | [Senior Software Engineer - Databases SRE / Sweden / Remote](https://jobicy.com/jobs/165438-senior-software-engineer-databases-sre-sweden-remote) | DevOps & Cloud | Grafana Labs | Germany,  Ireland,  Spain,  Sweden,  UK |  |
-| 2026-12-02 | [Technical Systems Developer](https://jobicy.com/jobs/165411-technical-systems-developer) | General Software | Clipboard | LATAM |  |
-| 2026-12-02 | [Electrical Design Engineer](https://jobicy.com/jobs/165396-electrical-design-engineer) | General Software | Armada | USA |  |
-| 2026-12-02 | [.NET Devs Services - Remote (Only Mexico)](https://jobicy.com/jobs/165373-net-devs-services-remote-only-mexico) | Backend | Orion Innovation | Mexico |  |
-| 2026-12-02 | [Software Engineer in Hardware Infrastructure](https://jobicy.com/jobs/165361-software-engineer-in-hardware-infrastructure-2) | DevOps & Cloud | Nebius | Europe |  |
-| 2026-12-02 | [Backend Engineer, Trusted Agentic Development](https://jobicy.com/jobs/165355-backend-engineer-trusted-agentic-development) | Backend | GitLab | Poland |  |
-| 2026-12-02 | [Senior Software Engineer](https://jobicy.com/jobs/158394-senior-software-engineer-19) | General Software | Spotify | Canada |  |
-| 2026-12-02 | [Senior Software Engineer - Enterprise AI](https://jobicy.com/jobs/158399-senior-software-engineer-enterprise-ai) | Data & AI | Spotify | USA |  |
-| 2026-12-02 | [Forward Deployed Engineer - Software Engineer - United Kingdom](https://jobicy.com/jobs/158357-forward-deployed-engineer-software-engineer-united-kingdom) | Solutions & Integrations | Elevenlabs | UK |  |
-| 2026-12-02 | [Senior AI Engineer, Agentic Platform](https://jobicy.com/jobs/158318-senior-ai-engineer-agentic-platform) | DevOps & Cloud | WorkWave | UK |  |
-| 2026-12-02 | [Golang System Software Engineer - Containers / Virtualisation](https://jobicy.com/jobs/158296-golang-system-software-engineer-containers-virtualisation) | Backend | Canonical | EMEA,  LATAM,  Canada,  USA | ✅ |
-| 2026-12-02 | [Product Engineer](https://jobicy.com/jobs/158270-product-engineer) | General Software | Roboflow | USA |  |
+| 2026-12-03 | [Frontend Software Engineer](https://jobicy.com/jobs/166705-frontend-software-engineer-2) | Frontend | Amplemarket | EMEA,  LATAM | ✅ |
+| 2026-12-03 | [Engineering Manager](https://jobicy.com/jobs/166702-engineering-manager-19) | Engineering Leadership | Amplemarket | EMEA,  LATAM,  Canada,  USA | ✅ |
+| 2026-12-03 | [Senior Python Backend Engineer, Financial Systems](https://jobicy.com/jobs/166693-senior-python-backend-engineer-financial-systems) | Backend | BriteCore | Argentina,  Brazil |  |
+| 2026-12-03 | [Senior Python Backend Engineer](https://jobicy.com/jobs/166691-senior-python-backend-engineer) | Backend | BriteCore | Argentina,  Brazil |  |
+| 2026-12-03 | [Senior Forward Deployed Engineer](https://jobicy.com/jobs/166687-senior-forward-deployed-engineer-4) | Solutions & Integrations | BriteCore | Argentina,  Brazil |  |
+| 2026-12-03 | [Senior Staff Engineer, Design Systems](https://jobicy.com/jobs/166466-senior-staff-engineer-design-systems) | General Software | Amplify | USA |  |
+| 2026-12-03 | [Engineering Team Lead](https://jobicy.com/jobs/166453-engineering-team-lead) | General Software | AWeber | USA |  |
+| 2026-12-03 | [Ramp - Software Engineer](https://jobicy.com/jobs/166441-ramp-software-engineer) | General Software | Silver.dev | Argentina |  |
+| 2026-12-03 | [ShareCare - AI Engineer](https://jobicy.com/jobs/166438-sharecare-ai-engineer) | Data & AI | Silver.dev | Argentina |  |
+| 2026-12-03 | [Tech Lead, Backend - GraphAware Hume](https://jobicy.com/jobs/166435-tech-lead-backend-graphaware-hume) | Backend | Neo4j | Czechia,  Italy,  UK |  |
+| 2026-12-03 | [Senior Software Engineer - GraphAware Hume](https://jobicy.com/jobs/166431-senior-software-engineer-graphaware-hume) | General Software | Neo4j | Czechia,  Italy,  UK |  |
+| 2026-12-03 | [Fullstack Engineers who want to move to SF](https://jobicy.com/jobs/166426-fullstack-engineers-who-want-to-move-to-sf) | Full-stack | Silver.dev | Argentina |  |
+| 2026-12-03 | [Director, GraphAware Engineering](https://jobicy.com/jobs/166420-director-graphaware-engineering) | Engineering Leadership | Neo4j | Czechia,  Italy,  UK |  |
+| 2026-12-03 | [Senior SDET - Real Estate](https://jobicy.com/jobs/166415-senior-sdet-real-estate) | QA & Testing | Truelogic | Brazil |  |
+| 2026-12-03 | [Backend Engineer - Data Infrastructure](https://jobicy.com/jobs/166197-backend-engineer-data-infrastructure) | DevOps & Cloud | Spotify | USA |  |
+| 2026-12-03 | [Functional Software Engineer](https://jobicy.com/jobs/165992-functional-software-engineer) | General Software | Obsidian Systems | Canada,  UK,  USA |  |
+| 2026-12-03 | [Staff AI Engineer - Grafana AI/ML / Sweden / Remote](https://jobicy.com/jobs/165981-staff-ai-engineer-grafana-ai-ml-sweden-remote) | Data & AI | Grafana Labs | Sweden |  |
+| 2026-12-03 | [Staff AI Engineer - Grafana AI/ML / Spain / Remote](https://jobicy.com/jobs/165980-staff-ai-engineer-grafana-ai-ml-spain-remote) | Data & AI | Grafana Labs | Spain |  |
+| 2026-12-03 | [Staff AI Engineer - Grafana AI/ML / Ireland / Remote](https://jobicy.com/jobs/165979-staff-ai-engineer-grafana-ai-ml-ireland-remote) | Data & AI | Grafana Labs | Ireland |  |
+| 2026-12-03 | [Staff AI Engineer - Grafana AI/ML / Germany / Remote](https://jobicy.com/jobs/165978-staff-ai-engineer-grafana-ai-ml-germany-remote) | Data & AI | Grafana Labs | Germany |  |
 
 ## How it works
 
