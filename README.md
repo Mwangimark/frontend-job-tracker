@@ -6,19 +6,19 @@ from the [Remotive](https://remotive.com) and [Jobicy](https://jobicy.com) publi
 
 **Live site:** https://mwangimark.github.io/frontend-job-tracker/ (Angular app in `site/`, redeployed after every update)
 
-**Last updated:** 2026-12-05 · **Jobs tracked:** 990 · **Open to Kenya:** 110 ·
-**New today:** 65 (32 open to Kenya)
+**Last updated:** 2026-12-06 · **Jobs tracked:** 1042 · **Open to Kenya:** 117 ·
+**New today:** 52 (7 open to Kenya)
 
-**By role:** General Software: 301 · Data & AI: 130 · Engineering Leadership: 96 · Backend: 88 · Full-stack: 82 · QA & Testing: 72 · Solutions & Integrations: 68 · DevOps & Cloud: 52 · Mobile: 38 · Frontend: 35 · Embedded & Systems: 28
+**By role:** General Software: 314 · Data & AI: 138 · Engineering Leadership: 96 · Backend: 93 · Full-stack: 87 · QA & Testing: 79 · Solutions & Integrations: 72 · DevOps & Cloud: 56 · Mobile: 42 · Frontend: 37 · Embedded & Systems: 28
 
 ## New jobs per day (last 30 days)
 
 ```mermaid
 xychart-beta
-    x-axis ["11-12", "11-13", "11-14", "11-15", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-03", "12-04", "12-05"]
+    x-axis ["11-12", "11-13", "11-14", "11-15", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-03", "12-04", "12-05", "12-06"]
     y-axis "New jobs" 0 --> 106
-    bar [106, 56, 47, 10, 32, 24, 35, 62, 46, 26, 47, 47, 33, 83, 27, 30, 50, 25, 64, 25, 50, 65]
-    line [7, 7, 1, 1, 0, 0, 2, 2, 0, 4, 2, 10, 0, 27, 2, 1, 0, 1, 6, 1, 4, 32]
+    bar [106, 56, 47, 10, 32, 24, 35, 62, 46, 26, 47, 47, 33, 83, 27, 30, 50, 25, 64, 25, 50, 65, 52]
+    line [7, 7, 1, 1, 0, 0, 2, 2, 0, 4, 2, 10, 0, 27, 2, 1, 0, 1, 6, 1, 4, 32, 7]
 ```
 Bars: all new jobs. Line: new jobs open to Kenya.
 
@@ -26,26 +26,26 @@ Bars: all new jobs. Line: new jobs open to Kenya.
 
 | Published | Job | Role | Company | Location | Open to Kenya |
 |---|---|---|---|---|---|
-| 2026-12-05 | [Fullstack Software Engineer](https://jobicy.com/jobs/167520-fullstack-software-engineer) | Full-stack | Amplemarket | EMEA,  LATAM | ✅ |
-| 2026-12-05 | [Lead Software Engineer (Active SC)](https://jobicy.com/jobs/167507-lead-software-engineer-active-sc) | General Software | Aker Systems | UK |  |
-| 2026-12-05 | [Lead QA Engineer](https://jobicy.com/jobs/167506-lead-qa-engineer) | QA & Testing | Aker Systems | UK |  |
-| 2026-12-05 | [Lead Data Platform Engineer - SC cleared](https://jobicy.com/jobs/167504-lead-data-platform-engineer-sc-cleared) | DevOps & Cloud | Aker Systems | UK |  |
-| 2026-12-05 | [Research Engineer - Distributed Training](https://jobicy.com/jobs/167492-research-engineer-distributed-training) | General Software | Prime Intellect | USA |  |
-| 2026-12-05 | [Tech Lead](https://jobicy.com/jobs/159001-tech-lead) | General Software | Enumerate | LATAM |  |
-| 2026-12-05 | [Staff Software Engineer, Tools & Systems](https://jobicy.com/jobs/158995-staff-software-engineer-tools-systems) | General Software | Mozilla | Spain |  |
-| 2026-12-05 | [Staff Software Engineer, Firefox Enterprise](https://jobicy.com/jobs/158985-staff-software-engineer-firefox-enterprise) | General Software | Mozilla | Germany |  |
-| 2026-12-05 | [English to Maltese Review Lead for UI, Marketing & Product Content](https://jobicy.com/jobs/158982-english-to-maltese-review-lead-for-ui-marketing-product-content) | General Software | Welo Global | Anywhere | ✅ |
-| 2026-12-05 | [English to Lao Review Lead for UI, Marketing & Product Content](https://jobicy.com/jobs/158980-english-to-lao-review-lead-for-ui-marketing-product-content) | General Software | Welo Global | Anywhere | ✅ |
-| 2026-12-05 | [Senior Software Engineer, Backend](https://jobicy.com/jobs/158960-senior-software-engineer-backend-2) | Backend | Flex | Brazil |  |
-| 2026-12-05 | [Python Software Engineer - Ubuntu Hardware Certification Team](https://jobicy.com/jobs/158954-python-software-engineer-ubuntu-hardware-certification-team) | Embedded & Systems | Canonical | EMEA | ✅ |
-| 2026-12-05 | [Python Software Engineer, Commercial Systems](https://jobicy.com/jobs/158952-python-software-engineer-commercial-systems) | Backend | Canonical | EMEA | ✅ |
-| 2026-12-05 | [Observability Engineering Manager](https://jobicy.com/jobs/158930-observability-engineering-manager) | Engineering Leadership | Canonical | EMEA,  Canada,  USA | ✅ |
-| 2026-12-05 | [Senior Forward Deployed Engineer (Full-Stack)](https://jobicy.com/jobs/158877-senior-forward-deployed-engineer-full-stack) | Full-stack | dscout | USA |  |
-| 2026-12-05 | [Solutions Architect for Automotive](https://jobicy.com/jobs/154514-solutions-architect-for-automotive) | Solutions & Integrations | Canonical | Anywhere | ✅ |
-| 2026-12-05 | [Software Engineer - Data Infrastructure - Kafka](https://jobicy.com/jobs/149988-software-engineer-data-infrastructure-kafka) | DevOps & Cloud | Canonical | EMEA | ✅ |
-| 2026-12-05 | [Engineering Manager - Public Cloud, Python, Golang](https://jobicy.com/jobs/149985-engineering-manager-public-cloud-python-golang) | Engineering Leadership | Canonical | EMEA,  LATAM,  Canada,  USA | ✅ |
-| 2026-12-05 | [1775 RPG/AS400 & JD Edwards EnterpriseOne Developer](https://jobicy.com/jobs/150052-1775-rpg-as400-jd-edwards-enterpriseone-developer) | General Software | Softgic | Anywhere | ✅ |
-| 2026-12-05 | [Software Engineer - Data Infrastructure - OpenSearch/ElasticSearch](https://jobicy.com/jobs/149994-software-engineer-data-infrastructure-opensearch-elasticsearch) | DevOps & Cloud | Canonical | EMEA | ✅ |
+| 2026-12-06 | [System Engineer (Compute Node)](https://jobicy.com/jobs/167767-system-engineer-compute-node-2) | Backend | Nebius | Europe |  |
+| 2026-12-06 | [Forward Deployed Engineer](https://jobicy.com/jobs/167765-forward-deployed-engineer-18) | Solutions & Integrations | FieldAI | Japan,  South Korea |  |
+| 2026-12-06 | [Senior Mobile Software Engineer - Android & iOS](https://jobicy.com/jobs/167756-senior-mobile-software-engineer-android-ios) | Mobile | Cresta | Canada,  USA |  |
+| 2026-12-06 | [Senior Full Stack Engineer - Conversation Intelligence](https://jobicy.com/jobs/167740-senior-full-stack-engineer-conversation-intelligence) | Full-stack | Cresta | Canada,  USA |  |
+| 2026-12-06 | [Marketing Engineer (AI Agents)](https://jobicy.com/jobs/167736-marketing-engineer-ai-agents) | Data & AI | Cresta | USA |  |
+| 2026-12-06 | [Senior Quality Assurance Engineer](https://jobicy.com/jobs/167730-senior-quality-assurance-engineer) | QA & Testing | Trading 212 | Poland,  Romania,  Spain |  |
+| 2026-12-06 | [AI/ML Engineer](https://jobicy.com/jobs/167718-ai-ml-engineer) | Data & AI | Melotech | Germany,  UK,  USA |  |
+| 2026-12-06 | [AI Product Engineer](https://jobicy.com/jobs/167714-ai-product-engineer-2) | Data & AI | Finary | Europe |  |
+| 2026-12-06 | [Forward Deployed Engineer](https://jobicy.com/jobs/167713-forward-deployed-engineer-17) | Solutions & Integrations | Databricks | Brazil |  |
+| 2026-12-06 | [Associate Forward Deployed Engineer (FDE)](https://jobicy.com/jobs/167702-associate-forward-deployed-engineer-fde) | Solutions & Integrations | Databricks | Brazil |  |
+| 2026-12-06 | [Full-Stack Developer, Music & Audio](https://jobicy.com/jobs/167690-full-stack-developer-music-audio) | Full-stack | Melotech | Germany,  UK,  USA |  |
+| 2026-12-06 | [Research Engineer: Clinical Simulation & Agent Evals](https://jobicy.com/jobs/167679-research-engineer-clinical-simulation-agent-evals) | General Software | League | Canada,  USA |  |
+| 2026-12-06 | [English to Bosnian Review Lead for UI, Marketing & Product Content](https://jobicy.com/jobs/167676-english-to-bosnian-review-lead-for-ui-marketing-product-content) | General Software | Welo Global | Argentina,  Australia,  Austria,  Belgium,  Brazil,  Bulgaria,  Canada,  China,  Costa Rica,  Croatia,  Czechia,  Denmark,  Finland,  France,  Germany,  Greece,  Hong Kong,  Hungary,  Ireland,  Israel,  Italy,  Japan,  Lithuania,  Malaysia,  Mexico,  Netherlands,  New Zealand,  Norway,  Philippines,  Poland,  Portugal,  Romania,  Singapore,  South Korea,  Spain,  Sweden,  Switzerland,  Thailand,  Türkiye,  UAE,  UK,  USA,  Vietnam |  |
+| 2026-12-06 | [Senior Rust Engineer](https://jobicy.com/jobs/167675-senior-rust-engineer) | General Software | Polygon Labs | APAC,  EMEA,  LATAM,  Canada,  USA | ✅ |
+| 2026-12-06 | [AI Platform Engineer](https://jobicy.com/jobs/167674-ai-platform-engineer-2) | DevOps & Cloud | Polygon Labs | EMEA,  USA | ✅ |
+| 2026-12-06 | [Senior QA Engineer - LATAM](https://jobicy.com/jobs/167671-senior-qa-engineer-latam) | QA & Testing | Lifted | LATAM |  |
+| 2026-12-06 | [Senior Software Engineer - Javascript- AD TECH EXPERIENCE REQUIRED (Remote- US only)](https://jobicy.com/jobs/167647-senior-software-engineer-javascript-ad-tech-experience-required-remote-us-only) | Frontend | Freestar | USA |  |
+| 2026-12-06 | [Freelance Senior iOS Developer](https://jobicy.com/jobs/167637-freelance-senior-ios-developer) | Mobile | Beyond Sports | Hungary |  |
+| 2026-12-06 | [Staff Software Engineer](https://jobicy.com/jobs/167627-staff-software-engineer-21) | General Software | Fluxon | Argentina |  |
+| 2026-12-06 | [Tech Lead](https://jobicy.com/jobs/167626-tech-lead-4) | General Software | Amplemarket | EMEA,  LATAM,  Canada,  USA | ✅ |
 
 ## How it works
 
