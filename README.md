@@ -6,19 +6,19 @@ from the [Remotive](https://remotive.com) and [Jobicy](https://jobicy.com) publi
 
 **Live site:** https://mwangimark.github.io/frontend-job-tracker/ (Angular app in `site/`, redeployed after every update)
 
-**Last updated:** 2026-12-13 · **Jobs tracked:** 1248 · **Open to Kenya:** 139 ·
-**New today:** 22 (0 open to Kenya)
+**Last updated:** 2026-12-14 · **Jobs tracked:** 1269 · **Open to Kenya:** 140 ·
+**New today:** 21 (1 open to Kenya)
 
-**By role:** General Software: 386 · Data & AI: 163 · Backend: 119 · Engineering Leadership: 115 · Full-stack: 106 · QA & Testing: 89 · Solutions & Integrations: 81 · DevOps & Cloud: 72 · Mobile: 47 · Frontend: 41 · Embedded & Systems: 29
+**By role:** General Software: 397 · Data & AI: 166 · Backend: 121 · Engineering Leadership: 115 · Full-stack: 108 · QA & Testing: 89 · Solutions & Integrations: 82 · DevOps & Cloud: 73 · Mobile: 47 · Frontend: 42 · Embedded & Systems: 29
 
 ## New jobs per day (last 30 days)
 
 ```mermaid
 xychart-beta
-    x-axis ["11-12", "11-13", "11-14", "11-15", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-03", "12-04", "12-05", "12-06", "12-07", "12-08", "12-09", "12-10", "12-11", "12-12", "12-13"]
-    y-axis "New jobs" 0 --> 106
-    bar [106, 56, 47, 10, 32, 24, 35, 62, 46, 26, 47, 47, 33, 83, 27, 30, 50, 25, 64, 25, 50, 65, 52, 56, 32, 40, 20, 14, 22, 22]
-    line [7, 7, 1, 1, 0, 0, 2, 2, 0, 4, 2, 10, 0, 27, 2, 1, 0, 1, 6, 1, 4, 32, 7, 7, 12, 1, 1, 1, 0, 0]
+    x-axis ["11-13", "11-14", "11-15", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-03", "12-04", "12-05", "12-06", "12-07", "12-08", "12-09", "12-10", "12-11", "12-12", "12-13", "12-14"]
+    y-axis "New jobs" 0 --> 83
+    bar [56, 47, 10, 32, 24, 35, 62, 46, 26, 47, 47, 33, 83, 27, 30, 50, 25, 64, 25, 50, 65, 52, 56, 32, 40, 20, 14, 22, 22, 21]
+    line [7, 1, 1, 0, 0, 2, 2, 0, 4, 2, 10, 0, 27, 2, 1, 0, 1, 6, 1, 4, 32, 7, 7, 12, 1, 1, 1, 0, 0, 1]
 ```
 Bars: all new jobs. Line: new jobs open to Kenya.
 
@@ -26,26 +26,26 @@ Bars: all new jobs. Line: new jobs open to Kenya.
 
 | Published | Job | Role | Company | Location | Open to Kenya |
 |---|---|---|---|---|---|
-| 2026-12-13 | [Staff Backend Engineer, Trusted Agentic Development](https://jobicy.com/jobs/168844-staff-backend-engineer-trusted-agentic-development) | Backend | GitLab | Poland |  |
-| 2026-12-13 | [Staff Backend Engineer, SF Extensibility and Ecosystem](https://jobicy.com/jobs/168843-staff-backend-engineer-sf-extensibility-and-ecosystem) | Backend | GitLab | UK |  |
-| 2026-12-13 | [Senior Backend Engineer, GitLab Orbit](https://jobicy.com/jobs/168838-senior-backend-engineer-gitlab-orbit) | Backend | GitLab | UK |  |
-| 2026-12-13 | [Senior Backend Engineer](https://jobicy.com/jobs/168836-senior-backend-engineer-21) | Backend | GitLab | UK |  |
-| 2026-12-13 | [Intermediate Backend Engineer](https://jobicy.com/jobs/168830-intermediate-backend-engineer) | Backend | GitLab | Poland |  |
-| 2026-12-13 | [Engineering Manager, Switchboard](https://jobicy.com/jobs/168824-engineering-manager-switchboard-2) | Engineering Leadership | GitLab | UK |  |
-| 2026-12-13 | [Perception Engineer](https://jobicy.com/jobs/168807-perception-engineer) | General Software | Motional | USA |  |
-| 2026-12-13 | [Senior Software Engineer - Machine Learning (Remote US)](https://jobicy.com/jobs/168805-senior-software-engineer-machine-learning-remote-us) | Data & AI | Legion Intelligence | USA |  |
-| 2026-12-13 | [Staff Physical Design Engineer](https://jobicy.com/jobs/168801-staff-physical-design-engineer) | General Software | EnCharge AI | Canada,  USA |  |
-| 2026-12-13 | [Documentation Platform Engineer](https://jobicy.com/jobs/168800-documentation-platform-engineer) | DevOps & Cloud | Tailscale | USA |  |
-| 2026-12-13 | [Director, Onboard Core Software](https://jobicy.com/jobs/168798-director-onboard-core-software) | Engineering Leadership | Motional | USA |  |
-| 2026-12-13 | [Senior RUST Developer / Senior Software Engineer - Platform (Remote US)](https://jobicy.com/jobs/168796-senior-rust-developer-senior-software-engineer-platform-remote-us) | DevOps & Cloud | Legion Intelligence | USA |  |
-| 2026-12-13 | [Principal Solutions Engineer](https://jobicy.com/jobs/168792-principal-solutions-engineer) | Solutions & Integrations | EnCharge AI | USA |  |
-| 2026-12-13 | [Principal Software Engineer / Rust Programmer - Platform (Remote US)](https://jobicy.com/jobs/168781-principal-software-engineer-rust-programmer-platform-remote-us) | DevOps & Cloud | Legion Intelligence | USA |  |
-| 2026-12-13 | [Lead DFT Engineer](https://jobicy.com/jobs/168776-lead-dft-engineer) | General Software | EnCharge AI | Canada,  USA |  |
-| 2026-12-13 | [Senior Staff Engineer - Business Spend](https://jobicy.com/jobs/168774-senior-staff-engineer-business-spend) | General Software | Pleo | Denmark,  Netherlands,  Portugal,  Spain,  UK |  |
-| 2026-12-13 | [Staff Software Engineer, Tools & Systems](https://jobicy.com/jobs/168750-staff-software-engineer-tools-systems-2) | General Software | Mozilla | UK |  |
-| 2026-12-13 | [Software Engineer - Spark (APAC)](https://jobicy.com/jobs/168723-software-engineer-spark-apac) | General Software | Supabase | APAC |  |
-| 2026-12-13 | [Principal Software Engineer - Remote Vehicle Assistance](https://jobicy.com/jobs/168721-principal-software-engineer-remote-vehicle-assistance) | General Software | Motional | Singapore |  |
-| 2026-12-13 | [Contract Staff Software Engineer-Bug Burndown, Firefox](https://jobicy.com/jobs/168720-contract-staff-software-engineer-bug-burndown-firefox) | General Software | Mozilla | UK |  |
+| 2026-12-14 | [Niva - Software Engineer](https://jobicy.com/jobs/169050-niva-software-engineer) | General Software | Silver.dev | Argentina,  Brazil |  |
+| 2026-12-14 | [Frontend Software Engineer](https://jobicy.com/jobs/169047-frontend-software-engineer-3) | Frontend | Newsweek | Argentina |  |
+| 2026-12-14 | [Stardex - Full Stack Engineer](https://jobicy.com/jobs/169043-stardex-full-stack-engineer) | Full-stack | Silver.dev | Argentina |  |
+| 2026-12-14 | [Backend (Java) Engineer - 1 Year Contract (Fully Remote)](https://jobicy.com/jobs/168984-backend-java-engineer-1-year-contract-fully-remote) | Backend | Binance | Brazil |  |
+| 2026-12-14 | [Principal Cloud Software Architect](https://jobicy.com/jobs/168979-principal-cloud-software-architect-2) | DevOps & Cloud | Caylent | Mexico |  |
+| 2026-12-14 | [Staff Software Engineer](https://jobicy.com/jobs/168958-staff-software-engineer-22) | General Software | VGS | Canada,  USA |  |
+| 2026-12-14 | [Staff Product Engineer](https://jobicy.com/jobs/168954-staff-product-engineer-3) | General Software | VGS | Canada,  USA |  |
+| 2026-12-14 | [Sr. Solutions Architect](https://jobicy.com/jobs/168950-sr-solutions-architect-3) | Solutions & Integrations | VGS | Canada,  USA |  |
+| 2026-12-14 | [Sr. Software Engineer (payments)](https://jobicy.com/jobs/168945-sr-software-engineer-payments) | General Software | VGS | Canada,  USA |  |
+| 2026-12-14 | [Sr. Software Engineer - DevEx](https://jobicy.com/jobs/168941-sr-software-engineer-devex) | General Software | VGS | Canada,  USA |  |
+| 2026-12-14 | [AI Principal Technical Consultant, AI Services](https://jobicy.com/jobs/168938-ai-principal-technical-consultant-ai-services) | Data & AI | AHEAD | USA |  |
+| 2026-12-14 | [Sr. Software Engineer](https://jobicy.com/jobs/168937-sr-software-engineer-6) | General Software | VGS | Canada,  USA |  |
+| 2026-12-14 | [Senior Software Engineer, Product/AI](https://jobicy.com/jobs/168905-senior-software-engineer-product-ai-2) | Data & AI | Customer.io | LATAM,  Canada,  USA |  |
+| 2026-12-14 | [Senior Software Engineer, Backend](https://jobicy.com/jobs/168904-senior-software-engineer-backend-6) | Backend | Customer.io | LATAM,  Canada,  USA |  |
+| 2026-12-14 | [Senior IBM Business Automation Workflow (BAW) Developer](https://jobicy.com/jobs/168903-senior-ibm-business-automation-workflow-baw-developer-2) | General Software | Oowlish Technology | Argentina,  Brazil |  |
+| 2026-12-14 | [Senior Full Stack Engineer, Premium](https://jobicy.com/jobs/168898-senior-full-stack-engineer-premium) | Full-stack | Rocket Money | USA |  |
+| 2026-12-14 | [GNC and Astrodynamics Engineering Intern (Summer 2027)](https://jobicy.com/jobs/168896-gnc-and-astrodynamics-engineering-intern-summer-2027) | General Software | Scout Space | USA |  |
+| 2026-12-14 | [Machine Learning Engineer](https://jobicy.com/jobs/168895-machine-learning-engineer-10) | Data & AI | Helm.ai | USA |  |
+| 2026-12-14 | [Electrical Engineer III](https://jobicy.com/jobs/168894-electrical-engineer-iii) | General Software | CannonDesign | USA |  |
+| 2026-12-14 | [Software Engineer - Turso](https://jobicy.com/jobs/168883-software-engineer-turso) | General Software | Supabase | Anywhere | ✅ |
 
 ## How it works
 
