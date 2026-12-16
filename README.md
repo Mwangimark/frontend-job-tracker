@@ -6,10 +6,10 @@ from the [Remotive](https://remotive.com) and [Jobicy](https://jobicy.com) publi
 
 **Live site:** https://mwangimark.github.io/frontend-job-tracker/ (Angular app in `site/`, redeployed after every update)
 
-**Last updated:** 2026-12-16 · **Jobs tracked:** 1279 · **Open to Kenya:** 140 ·
-**New today:** 10 (0 open to Kenya)
+**Last updated:** 2026-12-16 · **Jobs tracked:** 1311 · **Open to Kenya:** 140 ·
+**New today:** 42 (0 open to Kenya)
 
-**By role:** General Software: 398 · Data & AI: 167 · Backend: 121 · Engineering Leadership: 119 · Full-stack: 108 · QA & Testing: 89 · Solutions & Integrations: 84 · DevOps & Cloud: 73 · Mobile: 48 · Frontend: 43 · Embedded & Systems: 29
+**By role:** General Software: 416 · Data & AI: 168 · Backend: 122 · Engineering Leadership: 120 · Full-stack: 115 · QA & Testing: 89 · Solutions & Integrations: 87 · DevOps & Cloud: 74 · Mobile: 48 · Frontend: 43 · Embedded & Systems: 29
 
 ## New jobs per day (last 30 days)
 
@@ -17,7 +17,7 @@ from the [Remotive](https://remotive.com) and [Jobicy](https://jobicy.com) publi
 xychart-beta
     x-axis ["11-14", "11-15", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-03", "12-04", "12-05", "12-06", "12-07", "12-08", "12-09", "12-10", "12-11", "12-12", "12-13", "12-14", "12-16"]
     y-axis "New jobs" 0 --> 83
-    bar [47, 10, 32, 24, 35, 62, 46, 26, 47, 47, 33, 83, 27, 30, 50, 25, 64, 25, 50, 65, 52, 56, 32, 40, 20, 14, 22, 22, 21, 10]
+    bar [47, 10, 32, 24, 35, 62, 46, 26, 47, 47, 33, 83, 27, 30, 50, 25, 64, 25, 50, 65, 52, 56, 32, 40, 20, 14, 22, 22, 21, 42]
     line [1, 1, 0, 0, 2, 2, 0, 4, 2, 10, 0, 27, 2, 1, 0, 1, 6, 1, 4, 32, 7, 7, 12, 1, 1, 1, 0, 0, 1, 0]
 ```
 Bars: all new jobs. Line: new jobs open to Kenya.
@@ -26,26 +26,26 @@ Bars: all new jobs. Line: new jobs open to Kenya.
 
 | Published | Job | Role | Company | Location | Open to Kenya |
 |---|---|---|---|---|---|
-| 2026-12-15 | [Senior Engineering Manager – Payments (100% Remote within Spain)](https://jobicy.com/jobs/169232-senior-engineering-manager-payments-100-remote-within-spain) | Engineering Leadership | Docplanner | Spain |  |
-| 2026-12-15 | [Fuse - AI Engineer, People Operations](https://jobicy.com/jobs/169229-fuse-ai-engineer-people-operations) | Data & AI | Silver.dev | LATAM |  |
-| 2026-12-15 | [Senior Engineering Manager – Payments (100% Remote within Poland)](https://jobicy.com/jobs/169226-senior-engineering-manager-payments-100-remote-within-poland) | Engineering Leadership | Docplanner | Poland |  |
-| 2026-12-15 | [Fuse - Forward Deployed Engineer, Business Optimization](https://jobicy.com/jobs/169223-fuse-forward-deployed-engineer-business-optimization) | Solutions & Integrations | Silver.dev | LATAM |  |
-| 2026-12-15 | [The Mobile First Company - Senior/Staff Mobile Engineer](https://jobicy.com/jobs/169213-the-mobile-first-company-senior-staff-mobile-engineer) | Mobile | Silver.dev | Argentina |  |
-| 2026-12-15 | [Senior Engineering Manager, Data Platform](https://jobicy.com/jobs/169193-senior-engineering-manager-data-platform) | Engineering Leadership | brightwheel | USA |  |
-| 2026-12-15 | [Senior Serverless Architect (AWS)](https://jobicy.com/jobs/169183-senior-serverless-architect-aws) | General Software | Dev Technology Group, Inc. | USA |  |
-| 2026-12-15 | [Senior AWS Solutions Architect – Technical Lead](https://jobicy.com/jobs/169173-senior-aws-solutions-architect-technical-lead) | Solutions & Integrations | Dev Technology Group, Inc. | USA |  |
-| 2026-12-15 | [Senior Frontend Developer (React) - ShareGate](https://jobicy.com/jobs/169164-senior-frontend-developer-react-sharegate) | Frontend | Workleap | Canada |  |
-| 2026-12-15 | [Senior Director of Forward Deployed Engineering](https://jobicy.com/jobs/169115-senior-director-of-forward-deployed-engineering) | Engineering Leadership | BriteCore | USA |  |
-| 2026-12-14 | [Niva - Software Engineer](https://jobicy.com/jobs/169050-niva-software-engineer) | General Software | Silver.dev | Argentina,  Brazil |  |
-| 2026-12-14 | [Frontend Software Engineer](https://jobicy.com/jobs/169047-frontend-software-engineer-3) | Frontend | Newsweek | Argentina |  |
-| 2026-12-14 | [Stardex - Full Stack Engineer](https://jobicy.com/jobs/169043-stardex-full-stack-engineer) | Full-stack | Silver.dev | Argentina |  |
-| 2026-12-14 | [Backend (Java) Engineer - 1 Year Contract (Fully Remote)](https://jobicy.com/jobs/168984-backend-java-engineer-1-year-contract-fully-remote) | Backend | Binance | Brazil |  |
-| 2026-12-14 | [Principal Cloud Software Architect](https://jobicy.com/jobs/168979-principal-cloud-software-architect-2) | DevOps & Cloud | Caylent | Mexico |  |
-| 2026-12-14 | [Staff Software Engineer](https://jobicy.com/jobs/168958-staff-software-engineer-22) | General Software | VGS | Canada,  USA |  |
-| 2026-12-14 | [Staff Product Engineer](https://jobicy.com/jobs/168954-staff-product-engineer-3) | General Software | VGS | Canada,  USA |  |
-| 2026-12-14 | [Sr. Solutions Architect](https://jobicy.com/jobs/168950-sr-solutions-architect-3) | Solutions & Integrations | VGS | Canada,  USA |  |
-| 2026-12-14 | [Sr. Software Engineer (payments)](https://jobicy.com/jobs/168945-sr-software-engineer-payments) | General Software | VGS | Canada,  USA |  |
-| 2026-12-14 | [Sr. Software Engineer - DevEx](https://jobicy.com/jobs/168941-sr-software-engineer-devex) | General Software | VGS | Canada,  USA |  |
+| 2026-12-16 | [Full-Stack Engineer - Poland](https://jobicy.com/jobs/169478-full-stack-engineer-poland) | Full-stack | Elevenlabs | Poland |  |
+| 2026-12-16 | [Full-Stack Engineer (Frontend Leaning) - ElevenAI](https://jobicy.com/jobs/169475-full-stack-engineer-frontend-leaning-elevenai) | Full-stack | Elevenlabs | Bulgaria,  Czechia,  Denmark,  Germany,  Hungary,  Ireland,  Sweden,  Switzerland,  UAE,  UK |  |
+| 2026-12-16 | [Full-Stack Engineer (Front-End Leaning) - Poland](https://jobicy.com/jobs/169473-full-stack-engineer-front-end-leaning-poland) | Full-stack | Elevenlabs | Poland |  |
+| 2026-12-16 | [Senior Java Engineer (AWS & Microservices)](https://jobicy.com/jobs/169470-senior-java-engineer-aws-microservices) | Backend | Oowlish Technology | Brazil |  |
+| 2026-12-16 | [Full-Stack Engineer (Backend Leaning) - Poland](https://jobicy.com/jobs/169469-full-stack-engineer-backend-leaning-poland) | Full-stack | Elevenlabs | Poland |  |
+| 2026-12-16 | [Senior Engineering Manager (Patient New Verticals)](https://jobicy.com/jobs/169438-senior-engineering-manager-patient-new-verticals) | Engineering Leadership | Headway.co | USA |  |
+| 2026-12-16 | [Senior Software Engineer](https://jobicy.com/jobs/169411-senior-software-engineer-38) | General Software | PolicyMe | Canada |  |
+| 2026-12-16 | [Staff Engineer - Full Stack (Java/Kotlin) REMOTE](https://jobicy.com/jobs/169399-staff-engineer-full-stack-java-kotlin-remote) | Full-stack | Fanatics | USA |  |
+| 2026-12-16 | [Systems Engineer - Mission Performance](https://jobicy.com/jobs/169368-systems-engineer-mission-performance) | General Software | Reliable Robotics Corporation | USA |  |
+| 2026-12-16 | [Sr. Simulation Software Engineer](https://jobicy.com/jobs/169366-sr-simulation-software-engineer) | General Software | Reliable Robotics Corporation | USA |  |
+| 2026-12-16 | [Sr. Systems Engineer (Flight Planning and Displays Systems)](https://jobicy.com/jobs/169364-sr-systems-engineer-flight-planning-and-displays-systems) | General Software | Reliable Robotics Corporation | USA |  |
+| 2026-12-16 | [Sr. FPGA Engineer, Certification](https://jobicy.com/jobs/169362-sr-fpga-engineer-certification) | General Software | Reliable Robotics Corporation | USA |  |
+| 2026-12-16 | [Sr. Systems Engineer](https://jobicy.com/jobs/169360-sr-systems-engineer) | General Software | Reliable Robotics Corporation | USA |  |
+| 2026-12-16 | [Sr. FPGA Verification Engineer, Radar](https://jobicy.com/jobs/169358-sr-fpga-verification-engineer-radar) | General Software | Reliable Robotics Corporation | USA |  |
+| 2026-12-16 | [Sr. FPGA Design Engineer, Radar](https://jobicy.com/jobs/169356-sr-fpga-design-engineer-radar) | General Software | Reliable Robotics Corporation | USA |  |
+| 2026-12-16 | [Sr. Software Integration and Test Engineer](https://jobicy.com/jobs/169354-sr-software-integration-and-test-engineer) | Solutions & Integrations | Reliable Robotics Corporation | USA |  |
+| 2026-12-16 | [Build Software Engineer](https://jobicy.com/jobs/169351-build-software-engineer) | General Software | Reliable Robotics Corporation | USA |  |
+| 2026-12-16 | [Sr. Flight Control Law Engineer](https://jobicy.com/jobs/169347-sr-flight-control-law-engineer) | General Software | Reliable Robotics Corporation | USA |  |
+| 2026-12-16 | [Sr. Flight Software Engineer](https://jobicy.com/jobs/169344-sr-flight-software-engineer) | General Software | Reliable Robotics Corporation | USA |  |
+| 2026-12-16 | [Software Engineer, Mission Systems](https://jobicy.com/jobs/169341-software-engineer-mission-systems) | General Software | Reliable Robotics Corporation | USA |  |
 
 ## How it works
 
