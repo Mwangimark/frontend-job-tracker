@@ -6,19 +6,19 @@ from the [Remotive](https://remotive.com) and [Jobicy](https://jobicy.com) publi
 
 **Live site:** https://mwangimark.github.io/frontend-job-tracker/ (Angular app in `site/`, redeployed after every update)
 
-**Last updated:** 2026-12-16 · **Jobs tracked:** 1311 · **Open to Kenya:** 140 ·
-**New today:** 42 (0 open to Kenya)
+**Last updated:** 2026-12-17 · **Jobs tracked:** 1314 · **Open to Kenya:** 140 ·
+**New today:** 3 (0 open to Kenya)
 
-**By role:** General Software: 416 · Data & AI: 168 · Backend: 122 · Engineering Leadership: 120 · Full-stack: 115 · QA & Testing: 89 · Solutions & Integrations: 87 · DevOps & Cloud: 74 · Mobile: 48 · Frontend: 43 · Embedded & Systems: 29
+**By role:** General Software: 417 · Data & AI: 168 · Backend: 123 · Engineering Leadership: 120 · Full-stack: 115 · QA & Testing: 89 · Solutions & Integrations: 87 · DevOps & Cloud: 75 · Mobile: 48 · Frontend: 43 · Embedded & Systems: 29
 
 ## New jobs per day (last 30 days)
 
 ```mermaid
 xychart-beta
-    x-axis ["11-14", "11-15", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-03", "12-04", "12-05", "12-06", "12-07", "12-08", "12-09", "12-10", "12-11", "12-12", "12-13", "12-14", "12-16"]
+    x-axis ["11-15", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-03", "12-04", "12-05", "12-06", "12-07", "12-08", "12-09", "12-10", "12-11", "12-12", "12-13", "12-14", "12-16", "12-17"]
     y-axis "New jobs" 0 --> 83
-    bar [47, 10, 32, 24, 35, 62, 46, 26, 47, 47, 33, 83, 27, 30, 50, 25, 64, 25, 50, 65, 52, 56, 32, 40, 20, 14, 22, 22, 21, 42]
-    line [1, 1, 0, 0, 2, 2, 0, 4, 2, 10, 0, 27, 2, 1, 0, 1, 6, 1, 4, 32, 7, 7, 12, 1, 1, 1, 0, 0, 1, 0]
+    bar [10, 32, 24, 35, 62, 46, 26, 47, 47, 33, 83, 27, 30, 50, 25, 64, 25, 50, 65, 52, 56, 32, 40, 20, 14, 22, 22, 21, 42, 3]
+    line [1, 0, 0, 2, 2, 0, 4, 2, 10, 0, 27, 2, 1, 0, 1, 6, 1, 4, 32, 7, 7, 12, 1, 1, 1, 0, 0, 1, 0, 0]
 ```
 Bars: all new jobs. Line: new jobs open to Kenya.
 
@@ -26,6 +26,9 @@ Bars: all new jobs. Line: new jobs open to Kenya.
 
 | Published | Job | Role | Company | Location | Open to Kenya |
 |---|---|---|---|---|---|
+| 2026-12-17 | [Senior Engineer, AI & Data Platform](https://jobicy.com/jobs/169514-senior-engineer-ai-data-platform) | DevOps & Cloud | Vantage | Canada |  |
+| 2026-12-17 | [Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (DR)](https://jobicy.com/jobs/169513-senior-back-end-engineer-net-azure-creative-media-social-dr) | Backend | Truelogic | LATAM |  |
+| 2026-12-16 | [Senior Developer, Device Trust](https://jobicy.com/jobs/169486-senior-developer-device-trust) | General Software | 1Password | Canada,  USA |  |
 | 2026-12-16 | [Full-Stack Engineer - Poland](https://jobicy.com/jobs/169478-full-stack-engineer-poland) | Full-stack | Elevenlabs | Poland |  |
 | 2026-12-16 | [Full-Stack Engineer (Frontend Leaning) - ElevenAI](https://jobicy.com/jobs/169475-full-stack-engineer-frontend-leaning-elevenai) | Full-stack | Elevenlabs | Bulgaria,  Czechia,  Denmark,  Germany,  Hungary,  Ireland,  Sweden,  Switzerland,  UAE,  UK |  |
 | 2026-12-16 | [Full-Stack Engineer (Front-End Leaning) - Poland](https://jobicy.com/jobs/169473-full-stack-engineer-front-end-leaning-poland) | Full-stack | Elevenlabs | Poland |  |
@@ -43,9 +46,6 @@ Bars: all new jobs. Line: new jobs open to Kenya.
 | 2026-12-16 | [Sr. FPGA Design Engineer, Radar](https://jobicy.com/jobs/169356-sr-fpga-design-engineer-radar) | General Software | Reliable Robotics Corporation | USA |  |
 | 2026-12-16 | [Sr. Software Integration and Test Engineer](https://jobicy.com/jobs/169354-sr-software-integration-and-test-engineer) | Solutions & Integrations | Reliable Robotics Corporation | USA |  |
 | 2026-12-16 | [Build Software Engineer](https://jobicy.com/jobs/169351-build-software-engineer) | General Software | Reliable Robotics Corporation | USA |  |
-| 2026-12-16 | [Sr. Flight Control Law Engineer](https://jobicy.com/jobs/169347-sr-flight-control-law-engineer) | General Software | Reliable Robotics Corporation | USA |  |
-| 2026-12-16 | [Sr. Flight Software Engineer](https://jobicy.com/jobs/169344-sr-flight-software-engineer) | General Software | Reliable Robotics Corporation | USA |  |
-| 2026-12-16 | [Software Engineer, Mission Systems](https://jobicy.com/jobs/169341-software-engineer-mission-systems) | General Software | Reliable Robotics Corporation | USA |  |
 
 ## How it works
 
