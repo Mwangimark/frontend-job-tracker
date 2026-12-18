@@ -6,19 +6,19 @@ from the [Remotive](https://remotive.com) and [Jobicy](https://jobicy.com) publi
 
 **Live site:** https://mwangimark.github.io/frontend-job-tracker/ (Angular app in `site/`, redeployed after every update)
 
-**Last updated:** 2026-12-17 · **Jobs tracked:** 1314 · **Open to Kenya:** 140 ·
-**New today:** 3 (0 open to Kenya)
+**Last updated:** 2026-12-18 · **Jobs tracked:** 1337 · **Open to Kenya:** 140 ·
+**New today:** 23 (0 open to Kenya)
 
-**By role:** General Software: 417 · Data & AI: 168 · Backend: 123 · Engineering Leadership: 120 · Full-stack: 115 · QA & Testing: 89 · Solutions & Integrations: 87 · DevOps & Cloud: 75 · Mobile: 48 · Frontend: 43 · Embedded & Systems: 29
+**By role:** General Software: 426 · Data & AI: 170 · Backend: 125 · Engineering Leadership: 124 · Full-stack: 116 · QA & Testing: 91 · Solutions & Integrations: 88 · DevOps & Cloud: 77 · Mobile: 48 · Frontend: 43 · Embedded & Systems: 29
 
 ## New jobs per day (last 30 days)
 
 ```mermaid
 xychart-beta
-    x-axis ["11-15", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-03", "12-04", "12-05", "12-06", "12-07", "12-08", "12-09", "12-10", "12-11", "12-12", "12-13", "12-14", "12-16", "12-17"]
+    x-axis ["11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-03", "12-04", "12-05", "12-06", "12-07", "12-08", "12-09", "12-10", "12-11", "12-12", "12-13", "12-14", "12-16", "12-17", "12-18"]
     y-axis "New jobs" 0 --> 83
-    bar [10, 32, 24, 35, 62, 46, 26, 47, 47, 33, 83, 27, 30, 50, 25, 64, 25, 50, 65, 52, 56, 32, 40, 20, 14, 22, 22, 21, 42, 3]
-    line [1, 0, 0, 2, 2, 0, 4, 2, 10, 0, 27, 2, 1, 0, 1, 6, 1, 4, 32, 7, 7, 12, 1, 1, 1, 0, 0, 1, 0, 0]
+    bar [32, 24, 35, 62, 46, 26, 47, 47, 33, 83, 27, 30, 50, 25, 64, 25, 50, 65, 52, 56, 32, 40, 20, 14, 22, 22, 21, 42, 3, 23]
+    line [0, 0, 2, 2, 0, 4, 2, 10, 0, 27, 2, 1, 0, 1, 6, 1, 4, 32, 7, 7, 12, 1, 1, 1, 0, 0, 1, 0, 0, 0]
 ```
 Bars: all new jobs. Line: new jobs open to Kenya.
 
@@ -26,26 +26,26 @@ Bars: all new jobs. Line: new jobs open to Kenya.
 
 | Published | Job | Role | Company | Location | Open to Kenya |
 |---|---|---|---|---|---|
-| 2026-12-17 | [Senior Engineer, AI & Data Platform](https://jobicy.com/jobs/169514-senior-engineer-ai-data-platform) | DevOps & Cloud | Vantage | Canada |  |
-| 2026-12-17 | [Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (DR)](https://jobicy.com/jobs/169513-senior-back-end-engineer-net-azure-creative-media-social-dr) | Backend | Truelogic | LATAM |  |
-| 2026-12-16 | [Senior Developer, Device Trust](https://jobicy.com/jobs/169486-senior-developer-device-trust) | General Software | 1Password | Canada,  USA |  |
-| 2026-12-16 | [Full-Stack Engineer - Poland](https://jobicy.com/jobs/169478-full-stack-engineer-poland) | Full-stack | Elevenlabs | Poland |  |
-| 2026-12-16 | [Full-Stack Engineer (Frontend Leaning) - ElevenAI](https://jobicy.com/jobs/169475-full-stack-engineer-frontend-leaning-elevenai) | Full-stack | Elevenlabs | Bulgaria,  Czechia,  Denmark,  Germany,  Hungary,  Ireland,  Sweden,  Switzerland,  UAE,  UK |  |
-| 2026-12-16 | [Full-Stack Engineer (Front-End Leaning) - Poland](https://jobicy.com/jobs/169473-full-stack-engineer-front-end-leaning-poland) | Full-stack | Elevenlabs | Poland |  |
-| 2026-12-16 | [Senior Java Engineer (AWS & Microservices)](https://jobicy.com/jobs/169470-senior-java-engineer-aws-microservices) | Backend | Oowlish Technology | Brazil |  |
-| 2026-12-16 | [Full-Stack Engineer (Backend Leaning) - Poland](https://jobicy.com/jobs/169469-full-stack-engineer-backend-leaning-poland) | Full-stack | Elevenlabs | Poland |  |
-| 2026-12-16 | [Senior Engineering Manager (Patient New Verticals)](https://jobicy.com/jobs/169438-senior-engineering-manager-patient-new-verticals) | Engineering Leadership | Headway.co | USA |  |
-| 2026-12-16 | [Senior Software Engineer](https://jobicy.com/jobs/169411-senior-software-engineer-38) | General Software | PolicyMe | Canada |  |
-| 2026-12-16 | [Staff Engineer - Full Stack (Java/Kotlin) REMOTE](https://jobicy.com/jobs/169399-staff-engineer-full-stack-java-kotlin-remote) | Full-stack | Fanatics | USA |  |
-| 2026-12-16 | [Systems Engineer - Mission Performance](https://jobicy.com/jobs/169368-systems-engineer-mission-performance) | General Software | Reliable Robotics Corporation | USA |  |
-| 2026-12-16 | [Sr. Simulation Software Engineer](https://jobicy.com/jobs/169366-sr-simulation-software-engineer) | General Software | Reliable Robotics Corporation | USA |  |
-| 2026-12-16 | [Sr. Systems Engineer (Flight Planning and Displays Systems)](https://jobicy.com/jobs/169364-sr-systems-engineer-flight-planning-and-displays-systems) | General Software | Reliable Robotics Corporation | USA |  |
-| 2026-12-16 | [Sr. FPGA Engineer, Certification](https://jobicy.com/jobs/169362-sr-fpga-engineer-certification) | General Software | Reliable Robotics Corporation | USA |  |
-| 2026-12-16 | [Sr. Systems Engineer](https://jobicy.com/jobs/169360-sr-systems-engineer) | General Software | Reliable Robotics Corporation | USA |  |
-| 2026-12-16 | [Sr. FPGA Verification Engineer, Radar](https://jobicy.com/jobs/169358-sr-fpga-verification-engineer-radar) | General Software | Reliable Robotics Corporation | USA |  |
-| 2026-12-16 | [Sr. FPGA Design Engineer, Radar](https://jobicy.com/jobs/169356-sr-fpga-design-engineer-radar) | General Software | Reliable Robotics Corporation | USA |  |
-| 2026-12-16 | [Sr. Software Integration and Test Engineer](https://jobicy.com/jobs/169354-sr-software-integration-and-test-engineer) | Solutions & Integrations | Reliable Robotics Corporation | USA |  |
-| 2026-12-16 | [Build Software Engineer](https://jobicy.com/jobs/169351-build-software-engineer) | General Software | Reliable Robotics Corporation | USA |  |
+| 2026-12-18 | [Senior Backend Engineer (Python), AI Platform: AI Model Services](https://jobicy.com/jobs/169739-senior-backend-engineer-python-ai-platform-ai-model-services) | DevOps & Cloud | GitLab | Poland,  UK |  |
+| 2026-12-18 | [Engineering Manager, Architecture Engineering](https://jobicy.com/jobs/169737-engineering-manager-architecture-engineering) | Engineering Leadership | GitLab | UK |  |
+| 2026-12-18 | [Associate Backend Engineer](https://jobicy.com/jobs/169734-associate-backend-engineer) | Backend | GitLab | UK |  |
+| 2026-12-18 | [Software Engineering Internship, Remote Vehicle Assistance (RVA)](https://jobicy.com/jobs/169715-software-engineering-internship-remote-vehicle-assistance-rva) | General Software | Motional | Singapore |  |
+| 2026-12-18 | [Sr. Software Integration Engineer](https://jobicy.com/jobs/169677-sr-software-integration-engineer) | Solutions & Integrations | Ultima Genomics | USA |  |
+| 2026-12-17 | [Senior Backend Engineer: Product Application Team](https://jobicy.com/jobs/169669-senior-backend-engineer-product-application-team) | Backend | Logz.io | Poland |  |
+| 2026-12-17 | [Full-Stack Engineer (Mid-Level): Product Application Team](https://jobicy.com/jobs/169664-full-stack-engineer-mid-level-product-application-team) | Full-stack | Logz.io | Poland |  |
+| 2026-12-17 | [Senior Software Engineer, Agentic Customer Platform (Poland, Remote, B2B)](https://jobicy.com/jobs/169658-senior-software-engineer-agentic-customer-platform-poland-remote-b2b-3) | DevOps & Cloud | Samsara | Poland |  |
+| 2026-12-17 | [Senior Software Engineer, Containers](https://jobicy.com/jobs/169649-senior-software-engineer-containers-2) | General Software | Chainguard | Canada,  Germany,  UK,  USA |  |
+| 2026-12-17 | [Sr. Software Engineer](https://jobicy.com/jobs/169620-sr-software-engineer-7) | General Software | Felix Health | Canada |  |
+| 2026-12-17 | [Staff Software Engineer, Provider](https://jobicy.com/jobs/169609-staff-software-engineer-provider) | General Software | Headway.co | USA |  |
+| 2026-12-17 | [Bellatrix: Spanish > Portuguese (BR) Lyric Translation Reviewer](https://jobicy.com/jobs/169604-bellatrix-spanish-portuguese-br-lyric-translation-reviewer) | General Software | Welo Global | Brazil |  |
+| 2026-12-17 | [Web Automation Test Engineer](https://jobicy.com/jobs/169603-web-automation-test-engineer-3) | QA & Testing | Caylent | Mexico |  |
+| 2026-12-17 | [GTM AI Systems, Revenue Ops](https://jobicy.com/jobs/169602-gtm-ai-systems-revenue-ops) | Data & AI | TRM Labs | Argentina,  Brazil |  |
+| 2026-12-17 | [QA Engineer](https://jobicy.com/jobs/169599-qa-engineer-7) | QA & Testing | Newsweek | Argentina |  |
+| 2026-12-17 | [Associate Quality Analyst - Generative AI Data Quality](https://jobicy.com/jobs/169593-associate-quality-analyst-generative-ai-data-quality) | Data & AI | Welo Global | Mexico |  |
+| 2026-12-17 | [Senior Engineering Manager, CV Platform](https://jobicy.com/jobs/169566-senior-engineering-manager-cv-platform) | Engineering Leadership | Instacart | Israel |  |
+| 2026-12-17 | [Automation Engineer](https://jobicy.com/jobs/169562-automation-engineer-2) | General Software | Kasada | Australia |  |
+| 2026-12-17 | [Senior Software Developer](https://jobicy.com/jobs/169551-senior-software-developer-4) | General Software | Lightspeed Commerce | Canada |  |
+| 2026-12-17 | [Software Development Manager](https://jobicy.com/jobs/169545-software-development-manager-3) | General Software | Lightspeed Commerce | Canada |  |
 
 ## How it works
 
