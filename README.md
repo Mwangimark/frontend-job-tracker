@@ -6,19 +6,19 @@ from the [Remotive](https://remotive.com) and [Jobicy](https://jobicy.com) publi
 
 **Live site:** https://mwangimark.github.io/frontend-job-tracker/ (Angular app in `site/`, redeployed after every update)
 
-**Last updated:** 2026-12-24 · **Jobs tracked:** 1488 · **Open to Kenya:** 143 ·
-**New today:** 33 (0 open to Kenya)
+**Last updated:** 2026-12-25 · **Jobs tracked:** 1531 · **Open to Kenya:** 149 ·
+**New today:** 43 (6 open to Kenya)
 
-**By role:** General Software: 480 · Data & AI: 197 · Engineering Leadership: 141 · Backend: 131 · Full-stack: 126 · QA & Testing: 102 · Solutions & Integrations: 96 · DevOps & Cloud: 85 · Mobile: 54 · Frontend: 46 · Embedded & Systems: 30
+**By role:** General Software: 496 · Data & AI: 201 · Engineering Leadership: 149 · Backend: 135 · Full-stack: 127 · QA & Testing: 104 · Solutions & Integrations: 97 · DevOps & Cloud: 88 · Mobile: 58 · Frontend: 46 · Embedded & Systems: 30
 
 ## New jobs per day (last 30 days)
 
 ```mermaid
 xychart-beta
-    x-axis ["11-22", "11-23", "11-24", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-03", "12-04", "12-05", "12-06", "12-07", "12-08", "12-09", "12-10", "12-11", "12-12", "12-13", "12-14", "12-16", "12-17", "12-18", "12-19", "12-20", "12-21", "12-22", "12-23", "12-24"]
+    x-axis ["11-23", "11-24", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-03", "12-04", "12-05", "12-06", "12-07", "12-08", "12-09", "12-10", "12-11", "12-12", "12-13", "12-14", "12-16", "12-17", "12-18", "12-19", "12-20", "12-21", "12-22", "12-23", "12-24", "12-25"]
     y-axis "New jobs" 0 --> 83
-    bar [47, 47, 33, 83, 27, 30, 50, 25, 64, 25, 50, 65, 52, 56, 32, 40, 20, 14, 22, 22, 21, 42, 3, 23, 21, 18, 12, 34, 33, 33]
-    line [2, 10, 0, 27, 2, 1, 0, 1, 6, 1, 4, 32, 7, 7, 12, 1, 1, 1, 0, 0, 1, 0, 0, 0, 0, 1, 2, 0, 0, 0]
+    bar [47, 33, 83, 27, 30, 50, 25, 64, 25, 50, 65, 52, 56, 32, 40, 20, 14, 22, 22, 21, 42, 3, 23, 21, 18, 12, 34, 33, 33, 43]
+    line [10, 0, 27, 2, 1, 0, 1, 6, 1, 4, 32, 7, 7, 12, 1, 1, 1, 0, 0, 1, 0, 0, 0, 0, 1, 2, 0, 0, 0, 6]
 ```
 Bars: all new jobs. Line: new jobs open to Kenya.
 
@@ -26,26 +26,26 @@ Bars: all new jobs. Line: new jobs open to Kenya.
 
 | Published | Job | Role | Company | Location | Open to Kenya |
 |---|---|---|---|---|---|
-| 2026-12-24 | [Director of Engineering (Law Firm Software)](https://jobicy.com/jobs/171107-director-of-engineering-law-firm-software) | Engineering Leadership | Litify | USA |  |
-| 2026-12-24 | [Senior Software Engineer - Javascript- AD TECH EXPERIENCE REQUIRED (Remote- US only)](https://jobicy.com/jobs/171105-senior-software-engineer-javascript-ad-tech-experience-required-remote-us-only-2) | Frontend | Freestar | USA |  |
-| 2026-12-24 | [Associate Technical Architect (AI Agents)](https://jobicy.com/jobs/171104-associate-technical-architect-ai-agents) | Data & AI | Litify | USA |  |
-| 2026-12-24 | [Staff Software Engineer](https://jobicy.com/jobs/171093-staff-software-engineer-24) | General Software | Focus Consulting LLC | USA |  |
-| 2026-12-24 | [Senior Software Engineer](https://jobicy.com/jobs/171087-senior-software-engineer-42) | General Software | Focus Consulting LLC | USA |  |
-| 2026-12-24 | [Principal Software Engineer / MLI](https://jobicy.com/jobs/171086-principal-software-engineer-mli) | General Software | ExtraHop | USA |  |
-| 2026-12-24 | [Full-Stack Software Engineer, Signals](https://jobicy.com/jobs/171054-full-stack-software-engineer-signals) | Full-stack | Reddit | USA |  |
-| 2026-12-24 | [Front End Software Engineer, Consumer Engineering](https://jobicy.com/jobs/171053-front-end-software-engineer-consumer-engineering-2) | Frontend | Reddit | USA |  |
-| 2026-12-24 | [Engineering Manager, Reddit Perspectives](https://jobicy.com/jobs/171052-engineering-manager-reddit-perspectives) | Engineering Leadership | Reddit | USA |  |
-| 2026-12-24 | [Engineering Manager, Brand Safety & Verification](https://jobicy.com/jobs/171051-engineering-manager-brand-safety-verification) | Engineering Leadership | Reddit | USA |  |
-| 2026-12-24 | [Engineering Manager, Ad Formats Foundation](https://jobicy.com/jobs/171050-engineering-manager-ad-formats-foundation) | Engineering Leadership | Reddit | USA |  |
-| 2026-12-24 | [Backend Engineer III, User Safety](https://jobicy.com/jobs/171049-backend-engineer-iii-user-safety) | Backend | Reddit | USA |  |
-| 2026-12-24 | [Field Journeyman Site Acceptance Technician](https://jobicy.com/jobs/171019-field-journeyman-site-acceptance-technician) | General Software | Crusoe | USA |  |
-| 2026-12-24 | [Senior AI Platform Developer](https://jobicy.com/jobs/171017-senior-ai-platform-developer) | DevOps & Cloud | MaintainX | Canada |  |
-| 2026-12-24 | [Software Development Manager - ShareGate](https://jobicy.com/jobs/170999-software-development-manager-sharegate) | General Software | Workleap | Canada |  |
-| 2026-12-24 | [Software Engineer, Digital Operations](https://jobicy.com/jobs/170997-software-engineer-digital-operations) | General Software | BETA Technologies | Canada,  USA |  |
-| 2026-12-24 | [Full Stack Developer - Java & React (f/m/d)](https://jobicy.com/jobs/170993-full-stack-developer-java-react-f-m-d-5) | Full-stack | ecosio | Austria,  Croatia,  Germany,  Hungary,  Italy,  Portugal,  Spain,  UK |  |
-| 2026-12-24 | [Data Platform Engineer, Digital Operations](https://jobicy.com/jobs/170991-data-platform-engineer-digital-operations) | DevOps & Cloud | BETA Technologies | USA |  |
-| 2026-12-23 | [QA Engineer](https://jobicy.com/jobs/170967-qa-engineer-8) | QA & Testing | Zencastr | USA |  |
-| 2026-12-23 | [Data Engineering Intern](https://jobicy.com/jobs/170963-data-engineering-intern-2) | Data & AI | ANGI | USA |  |
+| 2026-12-25 | [Engineering Manager - Distributed Systems, Python / Go](https://jobicy.com/jobs/171455-engineering-manager-distributed-systems-python-go-2) | Engineering Leadership | Canonical | EMEA,  LATAM,  Canada,  USA | ✅ |
+| 2026-12-25 | [Engineering Manager, Commercial Systems](https://jobicy.com/jobs/171454-engineering-manager-commercial-systems-2) | Engineering Leadership | Canonical | EMEA | ✅ |
+| 2026-12-25 | [Engineering Manager- Ceph & Distributed Storage](https://jobicy.com/jobs/171452-engineering-manager-ceph-distributed-storage-3) | Engineering Leadership | Canonical | EMEA,  LATAM,  Canada,  USA | ✅ |
+| 2026-12-25 | [Senior Software Engineer – Data Focused](https://jobicy.com/jobs/171442-senior-software-engineer-data-focused) | Data & AI | Attain Talent | USA |  |
+| 2026-12-25 | [Mobile Application Developer](https://jobicy.com/jobs/171419-mobile-application-developer-2) | Mobile | BJAK | Austria |  |
+| 2026-12-25 | [Research Engineer - Data Infrastructure](https://jobicy.com/jobs/171406-research-engineer-data-infrastructure-2) | DevOps & Cloud | Elevenlabs | Bulgaria,  Poland,  UK,  USA |  |
+| 2026-12-25 | [Senior Staff Software Engineer](https://jobicy.com/jobs/171401-senior-staff-software-engineer-2) | General Software | Cision | Bulgaria,  Hungary |  |
+| 2026-12-25 | [Research Engineer - Web Crawlers](https://jobicy.com/jobs/171398-research-engineer-web-crawlers-2) | General Software | Elevenlabs | Bulgaria,  Poland,  UK,  USA |  |
+| 2026-12-25 | [*Scout Junior Quality Coordinator - Spanish (Mexico)](https://jobicy.com/jobs/171376-scout-junior-quality-coordinator-spanish-mexico-2) | QA & Testing | Welo Global | Mexico |  |
+| 2026-12-25 | [*Scout Junior Quality Coordinator - Portuguese (Brazil)](https://jobicy.com/jobs/171373-scout-junior-quality-coordinator-portuguese-brazil-2) | QA & Testing | Welo Global | Brazil |  |
+| 2026-12-25 | [Senior Manager, Solution Engineering - DocV](https://jobicy.com/jobs/171345-senior-manager-solution-engineering-docv-2) | General Software | Socure | USA |  |
+| 2026-12-25 | [Senior Growth Engineer, Acquisitions](https://jobicy.com/jobs/171326-senior-growth-engineer-acquisitions) | General Software | Sanity | Canada,  Ireland,  Norway,  UK,  USA |  |
+| 2026-12-24 | [Manager, Engineering (Football)](https://jobicy.com/jobs/171319-manager-engineering-football) | General Software | Teamworks | USA |  |
+| 2026-12-24 | [Senior AI Software Engineer, Product](https://jobicy.com/jobs/171318-senior-ai-software-engineer-product) | Data & AI | brightwheel | USA |  |
+| 2026-12-24 | [Team Leader, Engineering - Financial Connections](https://jobicy.com/jobs/171317-team-leader-engineering-financial-connections) | General Software | Rocket Money | USA |  |
+| 2026-12-24 | [Computer and Information Systems Manager](https://jobicy.com/jobs/171316-computer-and-information-systems-manager) | General Software | Tubi | USA |  |
+| 2026-12-24 | [Engineering Director - Commercial Systems](https://jobicy.com/jobs/171305-engineering-director-commercial-systems-2) | Engineering Leadership | Canonical | EMEA | ✅ |
+| 2026-12-24 | [Staff Android Engineer](https://jobicy.com/jobs/171303-staff-android-engineer-2) | Mobile | AlphaSense | Europe |  |
+| 2026-12-24 | [Engineering Director - Business Data](https://jobicy.com/jobs/171301-engineering-director-business-data-2) | Engineering Leadership | Canonical | EMEA | ✅ |
+| 2026-12-24 | [Senior Staff Engineer, iOS](https://jobicy.com/jobs/171299-senior-staff-engineer-ios-2) | Mobile | AlphaSense | UK |  |
 
 ## How it works
 
